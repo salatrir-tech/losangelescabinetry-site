@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://losangelescabinetry.com/sitemap.xml
